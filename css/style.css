@@ -1,0 +1,100 @@
+/* ===== Morais Tabacaria – Página de links ===== */
+:root {
+<<<<<<< HEAD
+  --bg: #0a4bb5;
+=======
+  --bg: #063686;
+>>>>>>> a54e6c8350ae6d8f5e2f5cda46b00b5dc5f347f2
+  --card: rgba(255, 255, 255, .08);
+  --line: rgba(255, 255, 255, .18);
+  --orange: #f28a1e;
+  --cyan: #34d4e8;
+  --red: #e3342f;
+  --text: #f4f1e8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+<<<<<<< HEAD
+/* Impede o "modo escuro" do navegador (ex.: Samsung Internet) de escurecer as cores */
+html { color-scheme: only light; }
+
+=======
+>>>>>>> a54e6c8350ae6d8f5e2f5cda46b00b5dc5f347f2
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(242, 138, 30, .22), transparent 45%),
+    radial-gradient(circle at 85% 30%, rgba(52, 212, 232, .18), transparent 45%),
+    var(--bg);
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px 40px;
+}
+
+main { width: 100%; max-width: 460px; text-align: center; }
+
+/* Logo e cabeçalho */
+.logo {
+  width: min(280px, 78vw);
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+  border-radius: 24px;
+  border: 2px solid rgba(255, 255, 255, .15);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .4);
+}
+h1 { position: absolute; left: -9999px; }
+.bar { height: 3px; width: 60px; margin: 0 auto 18px; border-radius: 2px; background: var(--red); }
+.sub { font-size: 15px; line-height: 1.5; opacity: .92; margin: 0 auto 24px; max-width: 360px; }
+
+/* Botões */
+.links { display: flex; flex-direction: column; gap: 12px; }
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 17px;
+  border: 1px solid rgba(255, 255, 255, .15);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+  transition: transform .15s, filter .15s;
+}
+.btn:hover, .btn:focus-visible { transform: translateY(-2px); filter: brightness(1.06); outline: none; }
+.btn svg { width: 26px; height: 26px; flex: none; }
+.btn span { flex: 1; text-align: left; }
+.btn small { display: block; font-weight: 400; font-size: 13px; opacity: .85; margin-top: 2px; }
+.arrow { opacity: .9; font-size: 22px; }
+
+<<<<<<< HEAD
+.btn.wa  { background: linear-gradient(135deg, #2bbf68, #1f9d55); }
+.btn.cat { background: linear-gradient(135deg, #f5a23c, #e07a22); }
+.btn.loc { background: linear-gradient(135deg, #f0524d, #c92f2a); }
+
+/* Mapa e endereço */
+.map { margin-top: 22px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255, 255, 255, .6); background: #ffffff; box-shadow: 0 4px 12px rgba(0, 0, 0, .25); }
+.map iframe { display: block; width: 100%; height: 260px; border: 0; }
+.addr { padding: 14px 16px; font-size: 14px; line-height: 1.5; text-align: left; color: #1b2440; }
+.addr b { color: #c92f2a; }
+
+footer { margin-top: 26px; font-size: 12px; opacity: .8; }
+=======
+.btn.wa  { background: linear-gradient(135deg, #1f9d55, #167a42); }
+.btn.cat { background: linear-gradient(135deg, #d9822b, #b8561c); }
+.btn.loc { background: linear-gradient(135deg, #2a9fc4, #1d6aa8); }
+
+/* Mapa e endereço */
+.map { margin-top: 22px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+.map iframe { display: block; width: 100%; height: 260px; border: 0; }
+.addr { padding: 14px 16px; font-size: 14px; line-height: 1.5; text-align: left; }
+.addr b { color: var(--orange); }
+
+footer { margin-top: 26px; font-size: 12px; opacity: .6; }
+>>>>>>> a54e6c8350ae6d8f5e2f5cda46b00b5dc5f347f2
